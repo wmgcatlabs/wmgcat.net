@@ -78,7 +78,7 @@ const MasonryTable = <T extends { id: number },>({
 					key={columnIndex}
 					className="w-masonry-column"
 				>
-					{column.map((item) => (
+					{column.map((item, i) => (
 						<motion.div
 							key={item?.id}
 							initial={{
@@ -90,7 +90,7 @@ const MasonryTable = <T extends { id: number },>({
 								scale: 1
 							}}
 						>
-							{render(item)}
+							{render(item, i * columns?.length + columnIndex)}
 						</motion.div>
 					))}
 				</div>

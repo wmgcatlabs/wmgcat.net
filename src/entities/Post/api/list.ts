@@ -1,4 +1,4 @@
-import type { Post } from "@/entities/Post";
+import type { Post } from "..";
 import type { Response } from "@/shared/api";
 import api from "@/shared/api";
 
@@ -12,7 +12,7 @@ import api from "@/shared/api";
 const list = async (
 	offset: number,
 	limit: number
-): Promise<Response<Post>> => {
+): Response<Post> => {
 	const { data } = await api.get<Response<Post>>("/posts", {
 		params: {
 			offset, 

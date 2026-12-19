@@ -8,7 +8,7 @@ import z from "zod";
 import { postSchema } from "../model/schema";
 import { zodResolver } from "@hookform/resolvers/zod";
 
-const Dashboard: React.FC = () => {
+const PublishPost: React.FC = () => {
 	const methods = useForm<
 		z.input<typeof postSchema>,
 		unknown,
@@ -63,4 +63,4 @@ const Dashboard: React.FC = () => {
 	);
 };
 
-export default Dashboard;
+export default PublishPost;

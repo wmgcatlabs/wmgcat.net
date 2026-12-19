@@ -23,7 +23,7 @@ const Spin: React.FC<{
 					className="p-4 z-1 w-full flex justify-center items-center"
 				>
 					<Image
-						src="/logo.png"
+						src="/logo.svg"
 						width={64}
 						height={64}
 						alt="Loading icon"

@@ -1,6 +1,6 @@
 import type { Response } from "@/shared/api";
 import { useInfiniteQuery } from "@tanstack/react-query";
-import list from "../api/list";
+import { list } from "@/entities/Post";
 import type { Post } from "@/entities/Post";
 
 const useInfiniteList = (count: number) => useInfiniteQuery<Response<Post>>({

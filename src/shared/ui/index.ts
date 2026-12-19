@@ -5,6 +5,7 @@ import ContentBlock from "./ContentBlocks";
 import Project from "./Project";
 import Textarea from "./Textarea";
 import Header from "./Header";
+import Modal from "./Modal";
 
 export {
 	Button,
@@ -13,7 +14,8 @@ export {
 	ContentBlock,
 	Project,
 	Textarea,
-	Header
+	Header,
+	Modal
 }
 
 

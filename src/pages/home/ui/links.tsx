@@ -9,68 +9,55 @@ import {
 	SiItchdotio,
 	SiNewgrounds,
 	SiPinterest,
-	SiTelegram
+	SiTelegram,
+  SiYoutube
 } from "react-icons/si";
+import ProfileLink from "./link";
 
 const Links: React.FC = () => {
 	return (
-		<div className="flex gap-4 flex-wrap justify-center items-center">
-			<Link
-				href="https://github.com/wmgcat"
-				target="_blank"
-			>
-				<Button variant="clear">
-					<SiGithub />
-				</Button>
-			</Link>
-			<Link
-				href="https://bsky.app/profile/wmgcat.bsky.social"
-				target="_blank"
-			>
-				<Button variant="clear">
-					<SiBluesky />
-				</Button>
-			</Link>
-			<Link
+		<div className="flex flex-col gap-4 flex-wrap justify-center items-center w-full">
+			<ProfileLink
+				icon={<SiTelegram />}
+				title="Telegram"
 				href="https://t.me/wmgcat"
-				target="_blank"
-			>
-				<Button variant="clear">
-					<SiTelegram />
-				</Button>
-			</Link>
-			<Link
-				href="https://www.deviantart.com/wmgcat"
-				target="_blank"
-			>
-				<Button variant="clear">
-					<SiDeviantart />
-				</Button>
-			</Link>
-			<Link
+			/>
+			<ProfileLink
+				icon={<SiBluesky />}
+				title="Bluesky"
+				href="https://bsky.app/profile/wmgcat.bsky.social"
+			/>
+			<hr />
+			<ProfileLink
+				icon={<SiYoutube />}
+				title="Youtube"
+				href="https://www.youtube.com/@wmgcat"
+			/>
+			<ProfileLink
+				icon={<SiGithub />}
+				title="Github"
+				href="https://github.com/wmgcat"
+			/>
+			<ProfileLink
+				icon={<SiNewgrounds />}
+				title="Newgrounds"
 				href="https://wmgcat.newgrounds.com"
-				target="_blank"
-			>
-				<Button variant="clear">
-					<SiNewgrounds />
-				</Button>
-			</Link>
-			<Link
-				href="https://wmgcat.itch.io/"
-				target="_blank"
-			>
-				<Button variant="clear">
-					<SiItchdotio />
-				</Button>
-			</Link>
-			<Link
+			/>
+			<ProfileLink
+				icon={<SiItchdotio />}
+				title="Itch.io"
+				href="https://wmgcat.itch.io"
+			/>
+			<ProfileLink
+				icon={<SiDeviantart />}
+				title="Deviantart"
+				href="https://www.deviantart.com/wmgcat"
+			/>
+			<ProfileLink
+				icon={<SiPinterest />}
+				title="Pinterest"
 				href="https://www.pinterest.com/wmgcat"
-				target="_blank"
-			>
-				<Button variant="clear">
-					<SiPinterest />
-				</Button>
-			</Link>
+			/>
 		</div>
 	);
 };

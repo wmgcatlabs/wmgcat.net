@@ -23,42 +23,47 @@ const Home: React.FC = () => {
 		<>
 			<Profile />
 			<Projects />
-			<ContentBlock
-				title="Blog"
-				extend={(
-					<Link href="/blog">
-						<Button variant="clear">
-							<LuChevronRight />
-						</Button>
-					</Link>
-				)}
-			>
-				<PostsList count={3} />
-			</ContentBlock>
-			<ContentBlock
-				title="Games"
-				extend={(
-					<Link href="/games">
-						<Button variant="clear">
-							<LuChevronRight />
-						</Button>
-					</Link>
-				)}
-			>
-				<GamesList count={10} />
-			</ContentBlock>
-			<ContentBlock
-				title="Arts"
-				extend={(
-					<Link href="/arts">
-						<Button variant="clear">
-							<LuChevronRight />
-						</Button>
-					</Link>
-				)}
-			>
-				<ArtsList count={10} />
-			</ContentBlock>
+			<div className="grid gap-4 grid-cols-12 max-lg:grid-cols-1">
+				<ContentBlock
+					className="col-span-7 max-lg:col-span-12"
+					extend={(
+						<Link href="/blog">
+							<Button variant="second">
+								Blog
+								<LuChevronRight />
+							</Button>
+						</Link>
+					)}
+				>
+					<PostsList count={3} />
+				</ContentBlock>
+				<ContentBlock
+					className="col-span-5 max-lg:col-span-12"
+					extend={(
+						<Link href="/games">
+							<Button variant="second">
+								Games
+								<LuChevronRight />
+							</Button>
+						</Link>
+					)}
+				>
+					<GamesList count={6} />
+				</ContentBlock>
+				<ContentBlock
+					className="col-span-12"
+					extend={(
+						<Link href="/arts">
+							<Button variant="second">
+								Arts
+								<LuChevronRight />
+							</Button>
+						</Link>
+					)}
+				>
+					<ArtsList count={10} />
+				</ContentBlock>
+			</div>
 		</>
 	);
 }

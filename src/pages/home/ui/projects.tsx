@@ -4,7 +4,7 @@ import { ContentBlock, Project } from "@/shared/ui";
 
 const Projects: React.FC = () => {
 	return (
-		<ContentBlock title="Projects">
+		<ContentBlock>
 			<div className="flex flex-col gap-4">
 				<Link
 					href="/articles/memorial"
@@ -17,14 +17,13 @@ const Projects: React.FC = () => {
 					/>
 				</Link>
 				<Link
-					href="https://ioy.app"
-					target="_blank"
+					href="/articles/oktobit-2022"
 					className="h-full"
 				>
 					<Project
-						title="ioy.app"
-						description="Webgames, arts, jams"
-						image="/ioy_banner.png"
+						title="Oktobit 2022"
+						description="20 arts"
+						image="/articles/oktobit-2022.png"
 					/>
 				</Link>
 			</div>

@@ -18,5 +18,20 @@
 
 body {
   background: var(--clr-bg);
+	
 	color: var(--clr-text);
+}
+
+body::after {
+	content: "";
+	position: fixed;
+	left: 0;
+	top: 0;
+	width: 100%;
+	min-height: inherit;
+	z-index: 1;
+	background-image: url("/noize.png");
+	background-repeat: repeat;
+	opacity: 0.175;
+	pointer-events: none;
 }
