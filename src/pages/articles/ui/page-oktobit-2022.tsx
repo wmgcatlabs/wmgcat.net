@@ -66,7 +66,7 @@ const PageOktobit2022: React.FC = () => {
 							<motion.div
 								initial={{ opacity: 0 + i / 20 }}
 								animate={{ opacity: 1 }}
-								className={`bg-primary! cursor-pointer rounded-2xl`}
+								className="bg-primary! cursor-pointer rounded-2xl"
 								onClick={() => setSelect(i)}
 							>
 								<Image

@@ -3,11 +3,7 @@ import {
 	motion
 } from "motion/react";
 
-const Modal: React.FC<{
-	children: React.ReactNode;
-}> = ({
-	children
-}) => {
+const Modal: React.FC<{ children: React.ReactNode; }> = ({ children }) => {
 	return (
 		<AnimatePresence mode="wait">
 			<motion.div
